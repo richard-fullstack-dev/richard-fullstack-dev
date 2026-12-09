@@ -12,7 +12,21 @@ Tech Stack & Skills
 
 Meine Projekte
 
-1. Angular Number Guesser
+1. Movie Rating App
+
+   Live Demo:
+   https://richard-movies.web.app
+
+   Quellcode:
+   https://github.com/richard-fullstack-dev/hosting_movie-rating-app
+
+Eine Echtzeit-Web-App zum Hinzufügen, Bewerten und Verwalten von Filmen. Sie ist eines meiner Referenzprojekte und zeigt den Aufbau einer vollständigen Webanwendung in einem bewusst einfachen Design.
+*   Technologien: Angular 21, TypeScript, Firebase Realtime Database, Firebase Hosting, Bootstrap, SASS.
+*   Wie es funktioniert: Alle Filme erscheinen in einer Liste mit Cover, Genre, Jahr, Durchschnittsbewertung und Anzahl der Bewertungen. Neue Filme lassen sich mit Titel, Genre, Erscheinungsjahr und optionaler Bild-URL hinzufügen. Jeder Film kann mit Name, Text und Punkten von 1 bis 10 bewertet werden, der Durchschnitt wird sofort aktualisiert.
+*   Technische Details: Ein zentraler Service hört mit onValue live auf die Datenbank und meldet jede Änderung sofort an die Oberfläche. Die App ist in Komponenten aufgeteilt und nutzt Routing mit Homepage, Film hinzufügen und Info-Seite. Ist eine Bild-URL fehlerhaft, erscheint automatisch ein Standard-Filmsymbol.
+*   Admin-Funktion (Testzugang): Der Login mit dem Benutzernamen admin und dem Passwort admin speichert den Status im localStorage. Damit lassen sich nach einer Bestätigung ausschließlich Filme ohne Cover löschen.
+
+2. Angular Number Guesser
   
    Live Demo:
    https://richardnumberguesser.netlify.app/
@@ -21,16 +35,3 @@ Ein interaktives Logikspiel, das mein solides Verständnis für Data Binding und
 *   Technologien: Angular, TypeScript, HTML, CSS.
 *   Wie es funktioniert: Die Anwendung generiert im Hintergrund eine Zufallszahl. Der Nutzer gibt seinen Tipp über ein Eingabefeld ab, und das Programm liefert sofortiges Feedback (z. B. "zu klein", "zu groß", "richtig"). 
 *   Technische Details: Das Projekt nutzt TypeScript-Klassen und Konstruktoren, um die jeweiligen Tipps (Objekte) direkt bei der Erstellung mit Startwerten zu initialisieren. Die Historie der bisherigen Tipps wird dynamisch in einem Array gespeichert und auf der Benutzeroberfläche ausgegeben.
-
-2. Movie Rating App
-
-  Live Demo: 
-  https://movie-rating-app-b3988.web.app/
-
-Eine komplexere Webanwendung, die meine Fähigkeiten in der Anbindung von externen Datenbanken und Backend-Diensten unter Beweis stellt.
-*   Technologien: Angular, TypeScript, Firebase.
-*   Wie es funktioniert: Eine Plattform, auf der Benutzer verschiedene Filme durchsuchen und bewerten können.
-*   Technische Details: Der technische Fokus liegt hier auf der Firebase-Datenbankintegration. Ein dedizierter `MovieService` übernimmt die asynchrone Kommunikation zwischen dem Angular-Frontend und dem Firebase-Backend (Abrufen und Speichern von Daten).
-
-Kontakt
-Ich bin immer offen für neue Herausforderungen und fachlichen Austausch! Wenn Sie eine spannende Position für den Vormittag zu besetzen haben, freue ich mich sehr über eine Kontaktaufnahme.
