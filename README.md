@@ -1,6 +1,6 @@
 Hallo! Ich bin Richard – Fullstack-Entwickler in Ausbildung
 
-Willkommen auf meinem GitHub-Profil! Ich bin ein motivierter Softwareentwickler, der seine langjährige, stabile Berufserfahrung und Präzision aus der Logistikbranche nun erfolgreich in der IT-Welt einsetzt. 
+Willkommen auf meinem GitHub-Profil! Ich bin ein motivierter angehender Webentwickler, der seine langjährige, stabile Berufserfahrung und Präzision aus der Logistikbranche nun erfolgreich in der IT-Welt einsetzt.
 
 Im Juli 2026 habe ich meine Weiterbildung zum Junior Frontend-Entwickler erfolgreich abgeschlossen. Mein offizielles, deutschsprachiges Zertifikat sende ich Ihnen auf Anfrage sehr gerne per E-Mail zu. Ab September 2026 starte ich meinen Backend-Kurs, mit dem ich im Frühjahr 2027 meine Ausbildung als Fullstack-Entwickler erfolgreich abschließen werde. Da dieser Unterricht nachmittags stattfindet, stehe ich ab sofort ausschließlich für Vormittagsschichten in Teilzeit zur Verfügung, um tatkräftig in einem Team mitzuwirken.
 
