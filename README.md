@@ -17,6 +17,8 @@ Meine aktuellen Projekte sind auf GitHub Schritt für Schritt nachvollziehbar. S
 ## Links
 
 - Meine Webseite: https://richard-fullstack.web.app
+<img width="1200" height="675" alt="portfolio" src="https://github.com/user-attachments/assets/50591d31-bd31-4822-9757-3ec781050077" />
+
 - LinkedIn: https://www.linkedin.com/in/richard-fullstack-dev
 - E-Mail: richard.fullstack.dev@gmail.com
 
@@ -52,6 +54,8 @@ Meine persönliche Portfolio-Webseite. Hier zeige ich meine Projekte und wie ich
 
 ### 2. Lunula Nails – Webseite für ein Nagelstudio
 
+<img width="1200" height="675" alt="lunula" src="https://github.com/user-attachments/assets/e345d96a-0bba-4179-bd68-eb7f17418acb" />
+
 Online ansehen: https://lunula-nails.web.app
 
 Quellcode: https://github.com/richard-fullstack-dev/lunulanails
@@ -63,6 +67,8 @@ Meine erste fertige Webseite für ein echtes Unternehmen, ein Nagelstudio in Gle
 - Arbeitsweise: Jede Änderung ist ein eigener Branch mit Pull Request. So ist die ganze Entwicklung auf GitHub zu sehen.
 
 ### 3. Movie Rating App
+
+<img width="1200" height="675" alt="movie" src="https://github.com/user-attachments/assets/d33cf0b3-8724-4c3f-861a-396efdab08ce" />
 
 Live Demo: https://richard-movies.web.app
 
