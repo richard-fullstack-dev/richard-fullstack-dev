@@ -1,30 +1,6 @@
-<a id="top"></a>
-
 # Hallo! Ich bin Richard – Fullstack-Entwickler in Ausbildung
 
-Angehender Webentwickler aus Fehring (Steiermark). Ich suche eine Stelle als **Junior Fullstack-Entwickler**.
-
-**[Meine Webseite](https://richard-fullstack.web.app)** · **[LinkedIn](https://www.linkedin.com/in/richard-fullstack-dev)** · **[E-Mail](mailto:richard.fullstack.dev@gmail.com)**
-
-## Meine Projekte im Überblick
-
-| Projekt | Technik | Live | Code | Details |
-|---|---|---|---|---|
-| Meine Webseite | Angular 17, TypeScript, Bootstrap, Sass, Firebase | [Live](https://richard-fullstack.web.app) | – | [Details](#1-meine-webseite-richard-fullstack) |
-| Lunula Nails | Angular 17, TypeScript, Bootstrap, Sass, Firebase | [Live](https://lunula-nails.web.app) | [Code](https://github.com/richard-fullstack-dev/lunulanails) | [Details](#2-lunula-nails) |
-| Movie Rating App | Angular 21, TypeScript, Firebase, Bootstrap, Sass | [Live](https://richard-movies.web.app) | [Code](https://github.com/richard-fullstack-dev/hosting_movie-rating-app) | [Details](#3-movie-rating-app) |
-| Angular Number Guesser | Angular, TypeScript, HTML, CSS | [Live](https://richardnumberguesser.netlify.app/) | – | [Details](#4-angular-number-guesser) |
-
-## Inhalt
-
-- [Über mich](#über-mich)
-- [So arbeite ich](#so-arbeite-ich)
-- [Tech Stack & Skills](#tech-stack--skills)
-- [Aktuell](#aktuell)
-- [Sprachen](#sprachen)
-- [Meine Projekte im Detail](#meine-projekte-im-detail)
-
-## Über mich
+Willkommen auf meinem GitHub-Profil! Ich bin ein motivierter angehender Webentwickler aus Fehring (Steiermark). Ich suche eine Stelle als Junior Fullstack-Entwickler.
 
 Meine Frontend-Ausbildung habe ich abgeschlossen (Prüfung am 27.11.2026). Seit Oktober 2026 mache ich die Java-Backend-Ausbildung. Im Mai 2027 bin ich fertig als Fullstack-Entwickler. Mein offizielles, deutschsprachiges Zertifikat sende ich Ihnen auf Anfrage sehr gerne per E-Mail zu. Da der Unterricht nachmittags stattfindet, stehe ich für Teilzeitstellen am Vormittag zur Verfügung.
 
@@ -38,7 +14,11 @@ Meine aktuellen Projekte sind auf GitHub Schritt für Schritt nachvollziehbar. S
 - **Dokumentation:** Ich schreibe auf, was ich wann und warum gemacht habe (Entwicklungsprotokoll).
 - **Offen beim KI-Einsatz:** Auf meiner Webseite steht, wo mir KI geholfen hat. Den Code und die Entscheidungen verstehe ich selbst.
 
-[↑ nach oben](#top)
+## Links
+
+- Meine Webseite: https://richard-fullstack.web.app
+- LinkedIn: https://www.linkedin.com/in/richard-fullstack-dev
+- E-Mail: richard.fullstack.dev@gmail.com
 
 ## Tech Stack & Skills
 
@@ -57,13 +37,11 @@ Meine aktuellen Projekte sind auf GitHub Schritt für Schritt nachvollziehbar. S
 - Deutsch (B2)
 - Englisch (Grundkenntnisse)
 
-[↑ nach oben](#top)
-
-## Meine Projekte im Detail
+## Meine Projekte
 
 ### 1. Meine Webseite: richard-fullstack
 
-Live Demo: https://richard-fullstack.web.app
+Online ansehen: https://richard-fullstack.web.app
 
 Meine persönliche Portfolio-Webseite. Hier zeige ich meine Projekte und wie ich arbeite: Schritt für Schritt, sauber und dokumentiert.
 
@@ -72,15 +50,13 @@ Meine persönliche Portfolio-Webseite. Hier zeige ich meine Projekte und wie ich
 - Eigenes Logo und eigenes Favicon.
 - Jede neue Funktion habe ich auf einem eigenen Branch gebaut und per Pull Request in den Hauptzweig übernommen.
 
-### 2. Lunula Nails
-
-Webseite für ein Nagelstudio in Gleisdorf
+### 2. Lunula Nails – Webseite für ein Nagelstudio
 
 Online ansehen: https://lunula-nails.web.app
 
 Quellcode: https://github.com/richard-fullstack-dev/lunulanails
 
-Meine erste fertige Webseite für ein echtes Unternehmen. Ich habe sie kostenlos als Referenzprojekt gemacht. Die Texte und Fotos stammen von der Inhaberin, mit ihrer Zustimmung.
+Meine erste fertige Webseite für ein echtes Unternehmen, ein Nagelstudio in Gleisdorf. Ich habe sie kostenlos als Referenzprojekt gemacht. Die Texte und Fotos stammen von der Inhaberin, mit ihrer Zustimmung.
 
 - Technologien: Angular 17, TypeScript, Bootstrap, Bootstrap Icons, Sass, Firebase Hosting.
 - Was es gibt: Startseite, Leistungen und Preise, Referenzen, Über mich und Kontakt, als Single-Page-Webseite.
@@ -88,7 +64,7 @@ Meine erste fertige Webseite für ein echtes Unternehmen. Ich habe sie kostenlos
 
 ### 3. Movie Rating App
 
-Online ansehen: https://richard-movies.web.app
+Live Demo: https://richard-movies.web.app
 
 Quellcode: https://github.com/richard-fullstack-dev/hosting_movie-rating-app
 
@@ -108,5 +84,3 @@ Ein interaktives Logikspiel, das mein solides Verständnis für Data Binding und
 - Technologien: Angular, TypeScript, HTML, CSS.
 - Wie es funktioniert: Die Anwendung generiert im Hintergrund eine Zufallszahl. Der Nutzer gibt seinen Tipp über ein Eingabefeld ab, und das Programm liefert sofortiges Feedback (z. B. "zu klein", "zu groß", "richtig").
 - Technische Details: Das Projekt nutzt TypeScript-Klassen und Konstruktoren, um die jeweiligen Tipps (Objekte) direkt bei der Erstellung mit Startwerten zu initialisieren. Die Historie der bisherigen Tipps wird dynamisch in einem Array gespeichert und auf der Benutzeroberfläche ausgegeben.
-
-[↑ nach oben](#top)
