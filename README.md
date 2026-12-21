@@ -17,8 +17,6 @@ Meine aktuellen Projekte sind auf GitHub Schritt für Schritt nachvollziehbar. S
 ## Links
 
 - Meine Webseite: https://richard-fullstack.web.app
-<img width="1200" height="675" alt="portfolio" src="https://github.com/user-attachments/assets/50591d31-bd31-4822-9757-3ec781050077" />
-
 - LinkedIn: https://www.linkedin.com/in/richard-fullstack-dev
 - E-Mail: richard.fullstack.dev@gmail.com
 
@@ -43,6 +41,8 @@ Meine aktuellen Projekte sind auf GitHub Schritt für Schritt nachvollziehbar. S
 
 ### 1. Meine Webseite: richard-fullstack
 
+<a href="https://richard-fullstack.web.app"><img width="1200" height="675" alt="portfolio" src="https://github.com/user-attachments/assets/50591d31-bd31-4822-9757-3ec781050077" /></a>
+
 Online ansehen: https://richard-fullstack.web.app
 
 Meine persönliche Portfolio-Webseite. Hier zeige ich meine Projekte und wie ich arbeite: Schritt für Schritt, sauber und dokumentiert.
@@ -54,7 +54,7 @@ Meine persönliche Portfolio-Webseite. Hier zeige ich meine Projekte und wie ich
 
 ### 2. Lunula Nails – Webseite für ein Nagelstudio
 
-<img width="1200" height="675" alt="lunula" src="https://github.com/user-attachments/assets/e345d96a-0bba-4179-bd68-eb7f17418acb" />
+<a href="https://lunula-nails.web.app"><img width="1200" height="675" alt="lunula" src="https://github.com/user-attachments/assets/e345d96a-0bba-4179-bd68-eb7f17418acb" /></a>
 
 Online ansehen: https://lunula-nails.web.app
 
@@ -68,7 +68,7 @@ Meine erste fertige Webseite für ein echtes Unternehmen, ein Nagelstudio in Gle
 
 ### 3. Movie Rating App
 
-<img width="1200" height="675" alt="movie" src="https://github.com/user-attachments/assets/d33cf0b3-8724-4c3f-861a-396efdab08ce" />
+<a href="https://richard-movies.web.app"><img width="1200" height="675" alt="movie" src="https://github.com/user-attachments/assets/d33cf0b3-8724-4c3f-861a-396efdab08ce" /></a>
 
 Live Demo: https://richard-movies.web.app
 
