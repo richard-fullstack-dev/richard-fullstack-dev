@@ -8,12 +8,12 @@ Angehender Webentwickler aus Fehring (Steiermark). Ich suche eine Stelle als **J
 
 ## Meine Projekte im Überblick
 
-| Projekt | Technik | Online | Code | Details |
+| Projekt | Technik | Live | Code | Details |
 |---|---|---|---|---|
-| Meine Webseite | Angular 17, TypeScript, Bootstrap, Sass, Firebase | [Online ansehen](https://richard-fullstack.web.app) | – | [Details](#1-meine-webseite-richard-fullstack) |
-| Lunula Nails | Angular 17, TypeScript, Bootstrap, Sass, Firebase | [Online ansehen](https://lunula-nails.web.app) | [GitHub](https://github.com/richard-fullstack-dev/lunulanails) | [Details](#2-lunula-nails) |
-| Movie Rating App | Angular 21, TypeScript, Firebase, Bootstrap, Sass | [Online ansehen](https://richard-movies.web.app) | [GitHub](https://github.com/richard-fullstack-dev/hosting_movie-rating-app) | [Details](#3-movie-rating-app) |
-| Angular Number Guesser | Angular, TypeScript, HTML, CSS | [Online ansehen](https://richardnumberguesser.netlify.app/) | – | [Details](#4-angular-number-guesser) |
+| Meine Webseite | Angular 17, TypeScript, Bootstrap, Sass, Firebase | [Live](https://richard-fullstack.web.app) | – | [Details](#1-meine-webseite-richard-fullstack) |
+| Lunula Nails | Angular 17, TypeScript, Bootstrap, Sass, Firebase | [Live](https://lunula-nails.web.app) | [Code](https://github.com/richard-fullstack-dev/lunulanails) | [Details](#2-lunula-nails) |
+| Movie Rating App | Angular 21, TypeScript, Firebase, Bootstrap, Sass | [Live](https://richard-movies.web.app) | [Code](https://github.com/richard-fullstack-dev/hosting_movie-rating-app) | [Details](#3-movie-rating-app) |
+| Angular Number Guesser | Angular, TypeScript, HTML, CSS | [Live](https://richardnumberguesser.netlify.app/) | – | [Details](#4-angular-number-guesser) |
 
 ## Inhalt
 
@@ -63,7 +63,7 @@ Meine aktuellen Projekte sind auf GitHub Schritt für Schritt nachvollziehbar. S
 
 ### 1. Meine Webseite: richard-fullstack
 
-Online ansehen: https://richard-fullstack.web.app
+Live Demo: https://richard-fullstack.web.app
 
 Meine persönliche Portfolio-Webseite. Hier zeige ich meine Projekte und wie ich arbeite: Schritt für Schritt, sauber und dokumentiert.
 
@@ -78,7 +78,7 @@ Webseite für ein Nagelstudio in Gleisdorf
 
 Online ansehen: https://lunula-nails.web.app
 
-Quellcode auf GitHub: https://github.com/richard-fullstack-dev/lunulanails
+Quellcode: https://github.com/richard-fullstack-dev/lunulanails
 
 Meine erste fertige Webseite für ein echtes Unternehmen. Ich habe sie kostenlos als Referenzprojekt gemacht. Die Texte und Fotos stammen von der Inhaberin, mit ihrer Zustimmung.
 
@@ -90,7 +90,7 @@ Meine erste fertige Webseite für ein echtes Unternehmen. Ich habe sie kostenlos
 
 Online ansehen: https://richard-movies.web.app
 
-Quellcode auf GitHub: https://github.com/richard-fullstack-dev/hosting_movie-rating-app
+Quellcode: https://github.com/richard-fullstack-dev/hosting_movie-rating-app
 
 Eine Echtzeit-Web-App zum Hinzufügen, Bewerten und Verwalten von Filmen. Sie ist eines meiner Referenzprojekte und zeigt den Aufbau einer vollständigen Webanwendung in einem bewusst einfachen Design.
 
@@ -101,7 +101,7 @@ Eine Echtzeit-Web-App zum Hinzufügen, Bewerten und Verwalten von Filmen. Sie is
 
 ### 4. Angular Number Guesser
 
-Online ansehen: https://richardnumberguesser.netlify.app/
+Live Demo: https://richardnumberguesser.netlify.app/
 
 Ein interaktives Logikspiel, das mein solides Verständnis für Data Binding und die Architektur von Angular-Komponenten demonstriert.
 
