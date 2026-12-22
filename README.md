@@ -1,5 +1,7 @@
 # Hallo! Ich bin Richard – Fullstack-Entwickler in Ausbildung
 
+Junior Frontend Developer · Angular · TypeScript · Sass · Firebase · Steiermark, Österreich
+
 Willkommen auf meinem GitHub-Profil! Ich bin ein motivierter angehender Webentwickler aus Fehring (Steiermark). Ich suche eine Stelle als Junior Fullstack-Entwickler.
 
 Meine Frontend-Ausbildung habe ich abgeschlossen (Prüfung am 27.11.2026). Seit Oktober 2026 mache ich die Java-Backend-Ausbildung. Im Mai 2027 bin ich fertig als Fullstack-Entwickler. Mein offizielles, deutschsprachiges Zertifikat sende ich Ihnen auf Anfrage sehr gerne per E-Mail zu. Da der Unterricht nachmittags stattfindet, stehe ich für Teilzeitstellen am Vormittag zur Verfügung.
